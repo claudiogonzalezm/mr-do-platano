@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mr. Do Platano</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <h1>Mr. Do Platano</h1>
+      <canvas id="game" width="480" height="432"></canvas>
+      <div class="hud">
+        <div>Plátanos: <span id="bananaCount">0</span>/<span id="bananaTotal">0</span></div>
+        <div>Monstruos: <span id="monsterCount">0</span></div>
+      </div>
+      <p class="help">Usa las flechas para moverte. Pulsa espacio para lanzar una bola.</p>
+      <div id="overlay" class="overlay visible">
+        <h2>Excava, recoge y sobrevive</h2>
+        <p>Tu misión es reunir todos los plátanos mientras evitas a los monstruos.</p>
+        <p>Presiona R para reiniciar.</p>
+      </div>
+    </div>
+    <script src="game.js"></script>
+  </body>
+</html>
